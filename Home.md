@@ -5,9 +5,9 @@ Welcome to the IDY0204---LAB1---TEAM-X wiki!
 * ORGANIZATION : The ministry of Science and new technology of Nigeria
 * SYSTEM : 
 
-PHASE 1:
+# PHASE 1:
 
-DESCRIPTION OF THE PROJECT
+## DESCRIPTION OF THE PROJECT
 
 Sample Project: Soko Virtual Resource Planning Web Application (Soko VRP)
 Organization 2
@@ -43,9 +43,11 @@ UPDATED DUE DATE: SAT. 29 SEPT
 NBR OF PAGES: 1-2 Pages
 STATUS
 STATUS: NOT APPROVED
-[04:36, 9/29/2018] Tedd: PHASE 2:
 
-REQUIREMENTS
+
+# PHASE 2:
+
+## REQUIREMENTS
 
 Sample Project: Soko Virtual Resource Planning Web Application (Soko VRP)
 Functional Requirements 5
@@ -85,9 +87,11 @@ DUE DATE: FRI. 28 SEPT
 UPDATED DUE DATE: MON. 01 OCT
 NBR OF PAGES: (need to be agreed in Monday’s meeting)
 STATUS: NOT APPROVED
-[04:37, 9/29/2018] Tedd: PHASE 3:
 
-ACQUISITION ACTIVITIES
+
+# PHASE 3:
+
+## # ACQUISITION ACTIVITIES
 
 Sample Project: Soko Virtual Resource Planning Web Application (Soko VRP)
 Software Development Life Cycle 19
